@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.0.0",
+  "plan_id": "DP-PROOFSTACK-48-c383ca7c",
+  "slug": "proofstack-48",
+  "title": "ProofStack 48",
+  "intent": "Cryptographic action receipt ledger, Capability Capsule compiler, Kahn Wave DAG, Saga rollback, and SHA-256 Ed25519 verification studio",
+  "planned_at": "2026-12-13T10:41:40.709597+00:00",
+  "planned_epoch": 1797158500,
+  "app_dir": ".",
+  "atelier_studios": {
+    "open_design_5250": {
+      "online": true,
+      "http_status": 200
+    },
+    "inception_design_5460": {
+      "online": true,
+      "http_status": 200
+    },
+    "atelier_desktop_5180": {
+      "online": true,
+      "http_status": 200
+    }
+  },
+  "lineage": {
+    "product": "proofstack-48",
+    "bg": "#ecebe7",
+    "accent": "#38450f",
+    "display_font": "Panchang",
+    "body_font": "Switzer",
+    "mono_font": "IBM Plex Mono",
+    "topology": "UNIQUE NON-STATIC TOPOLOGY (The page is the object): Find the printed or physical artefact that already exists in the subject's world and build the page as that thing. A wedding site is the invitation card. A restaurant is its menu. A conference is the ticket; a record is its sleeve; a shop is the receipt or the MUST include bespoke non-repeated layout, real interactive kinetic layer (Canvas/WebGL/animated SVG/drag physics), working slide-out Settings & Detail drawers, and zero static flat card clones.",
+    "motion_engine": "Shutter image: Live spring-damped motion, drag/scrub interaction, animated transitions",
+    "surface_path": "web/index.html",
+    "claimed_at": "2026-11-27T10:42:48.870933+00:00"
+  },
+  "scroll_architecture": "zero_scroll_paged",
+  "screen_budgets": {
+    "iphone_safari_390x664": {
+      "viewport": [
+        390,
+        664
+      ],
+      "header_max_px": 52,
+      "header_planned_px": 48,
+      "header_max_items": 2,
+      "controls_strip_max_px": 48,
+      "controls_planned_px": 42,
+      "filter_strategy": "bottom_sheet",
+      "bottom_nav_max_px": 56,
+      "bottom_nav_planned_px": 54,
+      "chrome_total_pct": 21.7,
+      "primary_stage_min_pct": 74.3,
+      "max_inner_scroll_screens": 1.45,
+      "forbid_desktop_copy_on_touch": true
+    },
+    "desktop_1440x900": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "header_max_px": 58,
+      "primary_stage_min_pct": 78.0,
+      "max_inner_scroll_screens": 1.45
+    }
+  },
+  "interactive_controls": [
+    "Primary Stage Interactive Controls (zero dead buttons)",
+    "Slide-Over / Bottom-Sheet Settings & Filter Drawer (open, apply, reset, Escape/backdrop close)",
+    "Bounded Deck / View Switcher (zero endless scroll)",
+    "LocalStorage State Persistence across reloads"
+  ]
+}

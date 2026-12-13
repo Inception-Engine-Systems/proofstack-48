@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.0.0",
+  "project": "proofstack-48",
+  "contest_id": "agent-stack-48",
+  "passed": true,
+  "non_synthetic": true,
+  "browser": "chromium-headless",
+  "measured_at_utc": "2026-12-13T10:47:19Z",
+  "duration_ms": 19381.1,
+  "console_errors": [],
+  "page_errors": [],
+  "local_failed_requests": [],
+  "viewports_tested": [
+    {
+      "viewport": "mobile_360x640",
+      "width": 360,
+      "height": 640,
+      "url": "/",
+      "passed": true,
+      "innerWidth": 360,
+      "innerHeight": 640,
+      "scrollWidth": 360,
+      "scrollHeight": 640,
+      "headerHeight": 58,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "url": "/web/index.html",
+      "passed": true,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "headerHeight": 58,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "mobile_landscape_844x390",
+      "width": 844,
+      "height": 390,
+      "url": "/web/index.html",
+      "passed": true,
+      "innerWidth": 844,
+      "innerHeight": 390,
+      "scrollWidth": 844,
+      "scrollHeight": 390,
+      "headerHeight": 62,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "tablet_768x1024",
+      "width": 768,
+      "height": 1024,
+      "url": "/web/index.html",
+      "passed": true,
+      "innerWidth": 768,
+      "innerHeight": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 1024,
+      "headerHeight": 62,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "desktop_1280x800",
+      "width": 1280,
+      "height": 800,
+      "url": "/web/index.html",
+      "passed": true,
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "scrollWidth": 1280,
+      "scrollHeight": 800,
+      "headerHeight": 62,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "url": "/web/index.html",
+      "passed": true,
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "scrollWidth": 1920,
+      "scrollHeight": 1080,
+      "headerHeight": 62,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "desktop_4k_3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "url": "/",
+      "passed": true,
+      "innerWidth": 3840,
+      "innerHeight": 2160,
+      "scrollWidth": 3840,
+      "scrollHeight": 2160,
+      "headerHeight": 62,
+      "minTouchBtnH": 44,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ],
+  "assertions": [
+    {
+      "name": "pristine_first_time_slate",
+      "passed": true
+    },
+    {
+      "name": "scenario_capsule_compilation",
+      "passed": true,
+      "detail": "83.62% saved"
+    },
+    {
+      "name": "execute_and_seal_ed25519_merkle",
+      "passed": true
+    },
+    {
+      "name": "browser_export_verified_by_python_cli",
+      "passed": true,
+      "stdout": "VERIFIED: task=ps48-healthcare status=VERIFIED_COMMITTED algo=Ed25519 leaves=6/6 merkle_root=23a849a185ec99683012576f65f1c7fce5625dda54e3aba88dfdd8b85c4ee17d"
+    },
+    {
+      "name": "byte_level_merkle_tamper_detection",
+      "passed": true
+    },
+    {
+      "name": "restore_verified_receipt",
+      "passed": true
+    },
+    {
+      "name": "compensating_saga_rollback_simulation",
+      "passed": true
+    },
+    {
+      "name": "benchmarks_guardrails_drawer_toggle",
+      "passed": true
+    },
+    {
+      "name": "live_server_rpc_dag_and_browser_ed25519_verify",
+      "passed": true
+    }
+  ]
+}

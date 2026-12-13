@@ -1,0 +1,270 @@
+{
+  "schema_version": "2.0",
+  "project": "ProofStack 48",
+  "benchmark_suite": "5-Workflow Enterprise MCP & Cryptographic Verification Benchmark",
+  "generated_utc": 1797158378.939,
+  "environment": {
+    "python_version": "3.11.2",
+    "crypto_algorithm": "Ed25519",
+    "catalog_tools": 48,
+    "catalog_domains": 8,
+    "claim_check_threshold_bytes": 4096
+  },
+  "summary": {
+    "workflows_evaluated": 5,
+    "flat_48_tool_tokens": 11466,
+    "avg_capsule_tokens": 1765.8,
+    "avg_schema_token_reduction_pct": 84.6,
+    "total_raw_intermediate_tokens": 22775,
+    "llm_intermediate_payload_tokens": 0,
+    "intermediate_payload_roundtrip_saved_pct": 100.0,
+    "tamper_attacks_tested": 50,
+    "tamper_attacks_detected": 50,
+    "tamper_detection_recall_pct": 100.0,
+    "saga_clean_state_pct": 100.0,
+    "unguarded_clean_state_pct": 0.0,
+    "capsule_plus_merkle_p50_ms": 0.55,
+    "capsule_plus_merkle_p95_ms": 0.619,
+    "capsule_plus_merkle_p99_ms": 0.714,
+    "verify_p50_ms": 0.562,
+    "verify_p95_ms": 0.657
+  },
+  "workflows": [
+    {
+      "workflow_id": "cloud_iam_remediation",
+      "title": "Cloud IAM Least-Privilege Remediation",
+      "domain": "cloud_iam",
+      "step_count": 5,
+      "wave_count": 5,
+      "flat_48_tool_tokens": 11466,
+      "capsule_tokens": 1763,
+      "tools_selected": 7,
+      "tokens_saved": 9703,
+      "token_reduction_pct": 84.62,
+      "capsule_compile_ms": 0.367,
+      "raw_intermediate_bytes": 12218,
+      "raw_intermediate_tokens": 5114,
+      "llm_context_payload_tokens": 0,
+      "payload_roundtrip_saved_pct": 100.0,
+      "claim_check_handles_created": 1,
+      "saga_clean_on_failure": true,
+      "unguarded_clean_on_failure": false,
+      "compensated_steps_count": 2,
+      "merkle_root": "b6098302353efb80689ffcae2c01a5036eb10ddf06228deacc20d99ce7bbda0f",
+      "signature_algorithm": "Ed25519"
+    },
+    {
+      "workflow_id": "healthcare_phi_export_guard",
+      "title": "Healthcare PHI Export Redaction Guard",
+      "domain": "healthcare_phi",
+      "step_count": 6,
+      "wave_count": 5,
+      "flat_48_tool_tokens": 11466,
+      "capsule_tokens": 1878,
+      "tools_selected": 8,
+      "tokens_saved": 9588,
+      "token_reduction_pct": 83.62,
+      "capsule_compile_ms": 0.215,
+      "raw_intermediate_bytes": 11421,
+      "raw_intermediate_tokens": 4746,
+      "llm_context_payload_tokens": 0,
+      "payload_roundtrip_saved_pct": 100.0,
+      "claim_check_handles_created": 1,
+      "saga_clean_on_failure": true,
+      "unguarded_clean_on_failure": false,
+      "compensated_steps_count": 2,
+      "merkle_root": "0620210163da0fa5c312c4726ffdf0ba2bad297786581ce7c2ad185289106f5c",
+      "signature_algorithm": "Ed25519"
+    },
+    {
+      "workflow_id": "finops_multi_ledger_reconcile",
+      "title": "FinOps Multi-Ledger Settlement",
+      "domain": "finops_ledger",
+      "step_count": 5,
+      "wave_count": 5,
+      "flat_48_tool_tokens": 11466,
+      "capsule_tokens": 1820,
+      "tools_selected": 7,
+      "tokens_saved": 9646,
+      "token_reduction_pct": 84.13,
+      "capsule_compile_ms": 0.227,
+      "raw_intermediate_bytes": 9735,
+      "raw_intermediate_tokens": 4313,
+      "llm_context_payload_tokens": 0,
+      "payload_roundtrip_saved_pct": 100.0,
+      "claim_check_handles_created": 1,
+      "saga_clean_on_failure": true,
+      "unguarded_clean_on_failure": false,
+      "compensated_steps_count": 2,
+      "merkle_root": "cace75d45edd4707e96bb54108aab34e2ef9c3802afa78100a0628a394c70879",
+      "signature_algorithm": "Ed25519"
+    },
+    {
+      "workflow_id": "secops_incident_containment",
+      "title": "SecOps Incident Containment",
+      "domain": "secops",
+      "step_count": 6,
+      "wave_count": 5,
+      "flat_48_tool_tokens": 11466,
+      "capsule_tokens": 1572,
+      "tools_selected": 8,
+      "tokens_saved": 9894,
+      "token_reduction_pct": 86.29,
+      "capsule_compile_ms": 0.231,
+      "raw_intermediate_bytes": 9822,
+      "raw_intermediate_tokens": 4251,
+      "llm_context_payload_tokens": 0,
+      "payload_roundtrip_saved_pct": 100.0,
+      "claim_check_handles_created": 1,
+      "saga_clean_on_failure": true,
+      "unguarded_clean_on_failure": false,
+      "compensated_steps_count": 2,
+      "merkle_root": "2202683560816644050bb5aa826062b6661931d96b23ba6dc400ea805c0f05fc",
+      "signature_algorithm": "Ed25519"
+    },
+    {
+      "workflow_id": "ci_signed_release_gate",
+      "title": "CI Signed Release & Canary Gate",
+      "domain": "git_ci",
+      "step_count": 5,
+      "wave_count": 5,
+      "flat_48_tool_tokens": 11466,
+      "capsule_tokens": 1796,
+      "tools_selected": 8,
+      "tokens_saved": 9670,
+      "token_reduction_pct": 84.34,
+      "capsule_compile_ms": 0.233,
+      "raw_intermediate_bytes": 9938,
+      "raw_intermediate_tokens": 4351,
+      "llm_context_payload_tokens": 0,
+      "payload_roundtrip_saved_pct": 100.0,
+      "claim_check_handles_created": 1,
+      "saga_clean_on_failure": true,
+      "unguarded_clean_on_failure": false,
+      "compensated_steps_count": 2,
+      "merkle_root": "633e887c0e6fcea87451028e1a74d953dba2c172e9695476768993b54c2e7b84",
+      "signature_algorithm": "Ed25519"
+    }
+  ],
+  "tamper_suite": {
+    "total_attacks": 50,
+    "detected": 50,
+    "recall_pct": 100.0,
+    "sample_attacks": [
+      {
+        "attack": "cloud_iam_remediation:bit_flip_args_sha256",
+        "detected": true,
+        "reasons": [
+          "leaf_digest_mismatch:step[1]=diff_policy",
+          "merkle_root_mismatch"
+        ],
+        "corrupted_steps_flagged": 1
+      },
+      {
+        "attack": "cloud_iam_remediation:single_byte_output_mutation",
+        "detected": true,
+        "reasons": [
+          "leaf_digest_mismatch:step[0]=inspect_iam",
+          "merkle_root_mismatch"
+        ],
+        "corrupted_steps_flagged": 1
+      },
+      {
+        "attack": "cloud_iam_remediation:arg_value_tamper",
+        "detected": true,
+        "reasons": [
+          "leaf_digest_mismatch:step[2]=stage_policy",
+          "merkle_root_mismatch"
+        ],
+        "corrupted_steps_flagged": 1
+      },
+      {
+        "attack": "cloud_iam_remediation:tool_name_substitution",
+        "detected": true,
+        "reasons": [
+          "leaf_digest_mismatch:step[1]=diff_policy",
+          "merkle_root_mismatch"
+        ],
+        "corrupted_steps_flagged": 1
+      },
+      {
+        "attack": "cloud_iam_remediation:arg_swap_between_steps",
+        "detected": true,
+        "reasons": [
+          "leaf_digest_mismatch:step[2]=stage_policy",
+          "leaf_digest_mismatch:step[3]=apply_policy",
+          "merkle_root_mismatch"
+        ],
+        "corrupted_steps_flagged": 2
+      },
+      {
+        "attack": "cloud_iam_remediation:leaf_reorder_attack",
+        "detected": true,
+        "reasons": [
+          "leaf_order_mismatch:step[0]=diff_policy",
+          "leaf_digest_mismatch:step[0]=diff_policy",
+          "leaf_order_mismatch:step[1]=inspect_iam",
+          "leaf_digest_mismatch:step[1]=inspect_iam",
+          "merkle_root_mismatch"
+        ],
+        "corrupted_steps_flagged": 2
+      },
+      {
+        "attack": "cloud_iam_remediation:merkle_sibling_flip",
+        "detected": true,
+        "reasons": [
+          "merkle_inclusion_mismatch:step[0]=inspect_iam"
+        ],
+        "corrupted_steps_flagged": 1
+      },
+      {
+        "attack": "cloud_iam_remediation:merkle_root_tamper",
+        "detected": true,
+        "reasons": [
+          "merkle_inclusion_mismatch:step[0]=inspect_iam",
+          "merkle_inclusion_mismatch:step[1]=diff_policy",
+          "merkle_inclusion_mismatch:step[2]=stage_policy",
+          "merkle_inclusion_mismatch:step[3]=apply_policy",
+          "merkle_inclusion_mismatch:step[4]=revoke_sessions",
+          "merkle_root_mismatch",
+          "ed25519_signature_invalid",
+          "envelope_sha256_mismatch"
+        ],
+        "corrupted_steps_flagged": 5
+      },
+      {
+        "attack": "cloud_iam_remediation:ed25519_signature_tamper",
+        "detected": true,
+        "reasons": [
+          "ed25519_signature_invalid"
+        ],
+        "corrupted_steps_flagged": 0
+      },
+      {
+        "attack": "cloud_iam_remediation:assertion_forgery",
+        "detected": true,
+        "reasons": [
+          "ed25519_signature_invalid",
+          "envelope_sha256_mismatch"
+        ],
+        "corrupted_steps_flagged": 0
+      }
+    ]
+  },
+  "saga_comparison": {
+    "workflows_tested": 5,
+    "proofstack_saga_clean": 5,
+    "proofstack_saga_clean_pct": 100.0,
+    "unguarded_clean": 0,
+    "unguarded_clean_pct": 0.0
+  },
+  "latency_ms": {
+    "iterations": 100,
+    "seal_p50_ms": 0.55,
+    "seal_p95_ms": 0.619,
+    "seal_p99_ms": 0.714,
+    "seal_mean_ms": 0.562,
+    "verify_p50_ms": 0.562,
+    "verify_p95_ms": 0.657
+  }
+}
